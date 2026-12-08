@@ -47,7 +47,7 @@ git clone https://github.com/ChiragRewaliya336/Jarvis-Agent
 ### 2. Navigate to the project folder
 
 ```bash
-cd Jarvis
+cd Jarvis-Agent
 ```
 
 ### 3. Install dependencies
